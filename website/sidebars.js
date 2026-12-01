@@ -243,6 +243,7 @@ module.exports = {
       items: [
         "babel-helper-compilation-targets",
         "babel-helper-module-imports",
+        "babel-helper-optional-chaining",
         "babel-helper-validator-identifier",
         "babel-helper-environment-visitor",
       ],
