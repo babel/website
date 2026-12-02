@@ -22,6 +22,7 @@ sidebar_label: Plugins List
 - [export-default-from](plugin-proposal-export-default-from.md)
 - [function-bind](plugin-proposal-function-bind.md)
 - [function-sent](plugin-proposal-function-sent.md)
+- [import-sync](plugin-proposal-import-sync.md)
 - [partial-application](plugin-proposal-partial-application.md)
 - [pipeline-operator](plugin-proposal-pipeline-operator.md)
 - [throw-expressions](plugin-proposal-throw-expressions.md)
