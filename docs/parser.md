@@ -286,7 +286,7 @@ The `asyncDoExpressions` plugin requires the `doExpressions` plugin to also be e
 
 | Version  | Changes                                                                                                                                       |
 | -------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| `v8.1.0` | Added `2021-10` to the `version` option of `partialApplication` |
+| `v8.2.0` | Added `2021-10` to the `version` option of `partialApplication` |
 | `v8.0.0` | Removed the `decoratorsBeforeExport` and `allowCallParenthesized` options of the `decorators` plugin. Removed `minimal` and `smart` from the `proposal` option of `pipelineOperator`. The `version` option of `partialApplication` is required |
 | `v7.21.0` | The default behavior of the `decorators`' `decoratorsBeforeExport` option is to allow decorators either before or after the `export` keyword. |
 | `v7.19.0` | The `syntaxType` option of the `recordAndTuple` plugin defaults to `hash`; added `allowCallParenthesized` option for the `decorators` plugin. |
@@ -331,9 +331,9 @@ When a plugin is specified multiple times, only the first options are considered
   - `version` (required, accepted values: `2018-07`, `2021-10`).
     Specify which version of the partial application proposal you are using.
     - `2018-07` represents the proposal as it was presented at the July 2018 TC39 meeting: `f(?, a)`.
-    - `2021-10` represents the proposal as it was updated in October 2021. A partial application is marked with `~`, and supports ordinal placeholders (`?0`) and a rest placeholder (`...`): `f~(?, a)`, `new C~(?, a)`, `f~(?1, ?0)`, `f~(a, ...)`.
+    - `2021-10` represents the proposal as it was updated in October 2021 ([`91d5ad1`](https://github.com/tc39/proposal-partial-application/tree/91d5ad1f3217ba24ff197ac83d2271ff80c79e23)). A partial application is marked with `~`, and supports ordinal placeholders (`?0`), a rest placeholder (`...`), partial application of `new`, and optional partial application: `f~(?, a)`, `f~(?1, ?0)`, `f~(a, ...)`, `new C~(?, a)`, `f?.~(?)`.
 
-    The two versions are mutually exclusive: for example, `f(?, a)` is a syntax error when `version` is `2021-10`.
+    The two versions use different syntax: for example, `f(?, a)` is a syntax error when `version` is `2021-10`.
 
 
 
