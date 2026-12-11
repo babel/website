@@ -79,6 +79,27 @@ import("mod", {
 }).then(babelHelpers.createModuleNsFilter(_exports));
 ```
 
+### `import.sync()`
+
+The `exports` option of [`import.sync()`](./plugin-proposal-import-sync.md) is transformed too. Since `import.sync()` returns the namespace directly, the filter is applied to its result instead of being chained with `.then()`:
+
+```js title="input.js"
+import.sync("mod", { exports: ["b", "a"] });
+import.sync("mod", options);
+```
+
+will be transformed to
+
+```js title="output.js"
+var _exports;
+babelHelpers.createModuleNsFilter(_exports = ["a", "b"])(import.sync("mod", {
+  exports: _exports
+}));
+babelHelpers.filterModuleNamespaceSync(_extractExports => import.sync("mod", _extractExports(options)));
+```
+
+To also compile `import.sync()` itself, enable [`@babel/plugin-proposal-import-sync`](./plugin-proposal-import-sync.md) together with a modules transform. Otherwise, enable the [`importSync`](./parser.md#ecmascript-proposals) parser plugin so that Babel can parse it.
+
 ## Installation
 
 ```shell npm2yarn
