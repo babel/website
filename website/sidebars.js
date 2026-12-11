@@ -263,6 +263,7 @@ module.exports = {
         "babel-plugin-proposal-optional-chaining-assign",
         "babel-plugin-proposal-partial-application",
         "babel-plugin-proposal-pipeline-operator",
+        "babel-plugin-proposal-structs",
         "babel-plugin-proposal-throw-expressions",
         "babel-plugin-syntax-module-blocks",
       ],
