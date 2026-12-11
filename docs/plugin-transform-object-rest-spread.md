@@ -138,6 +138,6 @@ You can read more about configuring plugin options [here](./plugins.md#plugin-op
 ## References
 
 - [Proposal: Object Rest/Spread Properties for ECMAScript](https://github.com/tc39/proposal-object-rest-spread)
-- [Spec](https://tc39.github.io/transform-object-rest-spread/)
+- [Spec](https://tc39.es/proposal-object-rest-spread/)
 - [Spread VS. Object.assign](http://2ality.com/2016/10/rest-spread-properties.html#spreading-objects-versus-objectassign)
 - [Assigning VS. defining properties](http://exploringjs.com/es6/ch_oop-besides-classes.html#sec_assigning-vs-defining-properties)
