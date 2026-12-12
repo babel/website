@@ -60,4 +60,4 @@ require("@babel/core").transformSync("code", {
 
 ## References
 
-- [ES3 Spec: Future Reserved Words](http://www.ecma-international.org/publications/files/ECMA-ST-ARCH/ECMA-262,%203rd%20edition,%20December%201999.pdf#page=26)
+- [ES3 Spec: Future Reserved Words](https://ecma-international.org/wp-content/uploads/ECMA-262_3rd_edition_december_1999.pdf#page=26)

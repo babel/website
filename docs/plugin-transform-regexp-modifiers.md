@@ -89,4 +89,4 @@ require("@babel/core").transformSync(code, {
 
 ## References
 
-- [Proposal: Regular Expression Pattern Modifiers for ECMAScript](https://github.com/tc39/transform-regexp-modifiers)
+- [Proposal: Regular Expression Pattern Modifiers for ECMAScript](https://github.com/tc39/proposal-regexp-modifiers)

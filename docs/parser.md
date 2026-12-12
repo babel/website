@@ -228,7 +228,7 @@ parse("code", {
 | ----------------------------------------------------------------- | ----------------------------------------- |
 | `flow` ([repo](https://github.com/facebook/flow))                 | `var a: string = "";`                     |
 | `flowComments` ([docs](https://flow.org/en/docs/types/comments/)) | <code>/\*:: type Foo = \{...}; \*/</code> |
-| `jsx` ([repo](https://facebook.github.io/jsx/))                   | `<a attr="b">{s}</a>`                     |
+| `jsx` ([repo](https://react.github.io/jsx/))                   | `<a attr="b">{s}</a>`                     |
 | `typescript` ([repo](https://github.com/Microsoft/TypeScript))    | `var a: string = "";`                     |
 | `v8intrinsic`                                                     | `%DebugPrint(foo);`                       |
 

@@ -65,4 +65,4 @@ require("@babel/core").transformSync("code", {
 
 ## References
 
-- [Proposal: ECMAScript Explicit Resource Management](https://github.com/tc39/transform-explicit-resource-management)
+- [Proposal: ECMAScript Explicit Resource Management](https://github.com/tc39/proposal-explicit-resource-management)

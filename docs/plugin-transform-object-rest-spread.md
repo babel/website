@@ -88,7 +88,7 @@ Consider migrating to the top level [`setSpreadProperties`](assumptions.md#setsp
 
 Please keep in mind that even if they're almost equivalent, there's an important difference between spread and `Object.assign`: **spread _defines_ new properties, while `Object.assign()` _sets_ them**, so using this mode might produce unexpected results in some cases.
 
-For detailed information please check out [Spread VS. Object.assign](http://2ality.com/2016/10/rest-spread-properties.html#spreading-objects-versus-objectassign) and [Assigning VS. defining properties](http://exploringjs.com/es6/ch_oop-besides-classes.html#sec_assigning-vs-defining-properties).
+For detailed information please check out [Spread VS. Object.assign](https://web.archive.org/web/20250331005839/https://2ality.com/2016/10/rest-spread-properties.html#spreading-objects-versus-objectassign) and [Assigning VS. defining properties](https://web.archive.org/web/20241126214028/https://exploringjs.com/es6/ch_oop-besides-classes.html#sec_assigning-vs-defining-properties).
 
 ### `useBuiltIns`
 
@@ -139,5 +139,5 @@ You can read more about configuring plugin options [here](./plugins.md#plugin-op
 
 - [Proposal: Object Rest/Spread Properties for ECMAScript](https://github.com/tc39/proposal-object-rest-spread)
 - [Spec](https://tc39.es/proposal-object-rest-spread/)
-- [Spread VS. Object.assign](http://2ality.com/2016/10/rest-spread-properties.html#spreading-objects-versus-objectassign)
-- [Assigning VS. defining properties](http://exploringjs.com/es6/ch_oop-besides-classes.html#sec_assigning-vs-defining-properties)
+- [Spread VS. Object.assign](https://web.archive.org/web/20250331005839/https://2ality.com/2016/10/rest-spread-properties.html#spreading-objects-versus-objectassign)
+- [Assigning VS. defining properties](https://web.archive.org/web/20241126214028/https://exploringjs.com/es6/ch_oop-besides-classes.html#sec_assigning-vs-defining-properties)
