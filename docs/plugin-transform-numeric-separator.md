@@ -105,10 +105,6 @@ If you need to further compile ES2015 Decimal, Binary, Hex and Octal number repr
 
 ```json title="babel.config.json"
 {
-  "presets": ["@babel/preset-env"],
-  "plugins": ["@babel/plugin-transform-numeric-separator"]
-}
-{
   "plugins": ["@babel/plugin-transform-numeric-separator", "@babel/plugin-transform-literals"]
 }
 ```
