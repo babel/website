@@ -546,7 +546,7 @@ class Child extends Parent {
 {
   "presets": ["@babel/preset-env"],
   "assumptions": {
-    "noNewArrows": false,
+    "noNewArrows": false
   }
 }
 ```

@@ -21,7 +21,7 @@ gulp.task("minify", () =>
         keepClassName: true
       }
     }))
-    .pipe(gulp.dest("./dist"));
+    .pipe(gulp.dest("./dist"))
 );
 ```
 

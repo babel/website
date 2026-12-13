@@ -33,6 +33,7 @@ export default {
       // and returns an expression which references the helper
       const typeofHelper = this.addHelper("typeof");
       t.isExpression(typeofHelper); // true
+    }
   }
 };
 ```
