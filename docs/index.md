@@ -67,7 +67,7 @@ export default function DiceRoll(){
 ```
 
 :::tip
-Learn more about [JSX](https://facebook.github.io/jsx/)
+Learn more about [JSX](https://react.github.io/jsx/)
 :::
 
 ## Type Annotations (Flow and TypeScript)

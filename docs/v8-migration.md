@@ -341,7 +341,7 @@ The following syntax plugins are no longer needed, you can safely remove them fr
   - <p>">" is greater than.</p>
   + <p>"{'>'}" is greater than.</p>
   ```
-  **Notes**: This is technically a spec compliance fix because the [JSX specification](https://facebook.github.io/jsx/#prod-JSXTextCharacter) already forbids them. However, we have chosen to postpone it until Babel 8 because it could break someone's code.
+  **Notes**: This is technically a spec compliance fix because the [JSX specification](https://react.github.io/jsx/#prod-JSXTextCharacter) already forbids them. However, we have chosen to postpone it until Babel 8 because it could break someone's code.
 
 ### `@babel/generator` {#babel-generator}
 

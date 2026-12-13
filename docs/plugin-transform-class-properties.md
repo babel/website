@@ -99,7 +99,7 @@ Consider migrating to the top level [`setPublicClassFields`](assumptions.md#setp
 }
 ```
 
-For an explanation of the consequences of using either, see [Definition vs. Assignment](http://2ality.com/2012/08/property-definition-assignment.html) (TL;DR in Part 5)
+For an explanation of the consequences of using either, see [Definition vs. Assignment](https://web.archive.org/web/20260314172512/https://2ality.com/2012/08/property-definition-assignment.html) (TL;DR in Part 5)
 
 #### Example
 
