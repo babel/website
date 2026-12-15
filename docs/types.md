@@ -3142,7 +3142,7 @@ See also `t.isTSModuleDeclaration(node, opts)` and `t.assertTSModuleDeclaration(
 
 AST Node `TSModuleDeclaration` shape:
 - `id`: `TSEntityName | StringLiteral` (required)
-- `body`: `TSModuleBlock` (required)
+- `body`: `TSModuleBlock` (default: `null`)
 - `declare`: `boolean` (default: `null`, excluded from builder function)
 - `kind`: `"global" | "namespace" | "module"` (default: `'namespace'`, excluded from builder function)
 
