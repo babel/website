@@ -722,3 +722,6 @@
 - name: Wordfully
   url: https://wordfully.ai/
   logo: wordfully.svg
+- name: FrontendAtlas
+  url: https://frontendatlas.com/
+  logo: frontendatlas.svg
