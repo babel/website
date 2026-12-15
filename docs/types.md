@@ -3176,7 +3176,7 @@ See also `t.isTSModuleDeclaration(node, opts)` and `t.assertTSModuleDeclaration(
 
 AST Node `TSModuleDeclaration` shape:
 - `id`: `Identifier | StringLiteral` (required)
-- `body`: `TSModuleBlock | TSModuleDeclaration` (required)
+- `body`: `TSModuleBlock | TSModuleDeclaration` (default: `null`)
 - `declare`: `boolean` (default: `null`, excluded from builder function)
 - `global`: `boolean` (default: `null`, excluded from builder function)
 - `kind`: `"global" | "module" | "namespace"` (required)
