@@ -30,6 +30,21 @@ function findMarkDownSync(startPath) {
 }
 const toolsMD = findMarkDownSync("./data/tools/");
 
+// Show vlt alongside the default npm2yarn tabs (Yarn, pnpm, Bun)
+const npm2yarnConverters = [
+  "yarn",
+  "pnpm",
+  "bun",
+  [
+    "vlt",
+    (code: string) =>
+      code
+        .replace(/^npm (install|uninstall)\b/gm, "vlt $1")
+        .replace(/ --save(?= |$)/gm, "")
+        .replace(/^npx /gm, "vlx "),
+  ],
+];
+
 function loadMD(fsPath) {
   return fs.readFileSync(path.join(__dirname, fsPath), "utf8");
 }
@@ -178,7 +193,12 @@ const siteConfig: Config = {
           customCss: [require.resolve("./src/css/custom.css")],
         },
         pages: {
-          remarkPlugins: [require("@docusaurus/remark-plugin-npm2yarn")],
+          remarkPlugins: [
+            [
+              require("@docusaurus/remark-plugin-npm2yarn"),
+              { converters: npm2yarnConverters },
+            ],
+          ],
         },
         docs: {
           editUrl: "https://github.com/babel/website/edit/main/docs",
@@ -198,7 +218,10 @@ const siteConfig: Config = {
             ],
           ],
           remarkPlugins: [
-            [require("@docusaurus/remark-plugin-npm2yarn"), { sync: true }],
+            [
+              require("@docusaurus/remark-plugin-npm2yarn"),
+              { sync: true, converters: npm2yarnConverters },
+            ],
           ],
         },
         blog: {
@@ -206,7 +229,12 @@ const siteConfig: Config = {
           blogSidebarCount: "ALL",
           onInlineAuthors: "throw",
           onUntruncatedBlogPosts: "throw",
-          remarkPlugins: [require("@docusaurus/remark-plugin-npm2yarn")],
+          remarkPlugins: [
+            [
+              require("@docusaurus/remark-plugin-npm2yarn"),
+              { converters: npm2yarnConverters },
+            ],
+          ],
         },
         // ...
       },
