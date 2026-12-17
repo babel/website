@@ -728,3 +728,6 @@
 - name: Online Solitaire
   url: https://online-solitaire.com/
   logo: onlinesolitaire.svg
+- name: World of Card Games
+  url: https://worldofcardgames.com/
+  logo: worldofcardgames.svg
