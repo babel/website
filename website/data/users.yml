@@ -725,3 +725,6 @@
 - name: FrontendAtlas
   url: https://frontendatlas.com/
   logo: frontendatlas.svg
+- name: Online Solitaire
+  url: https://online-solitaire.com/
+  logo: onlinesolitaire.svg
