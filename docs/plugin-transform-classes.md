@@ -164,7 +164,7 @@ instead of being defined. This can result in the following not working:
 
 ```js title="JavaScript"
 class Foo {
-  set bar() {
+  set bar(value) {
     throw new Error("foo!");
   }
 }

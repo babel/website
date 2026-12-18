@@ -128,7 +128,7 @@ module.exports = (api) => {
     visitor: {
       ThisExpression(path) {
         path.replaceWith(t.identifier("globalThis"));
-      }
+      },
       // highlight-start
       "FunctionDeclaration|FunctionExpression|ObjectMethod|ClassMethod|ClassPrivateMethod"(path) {
         path.skip();
@@ -150,7 +150,7 @@ module.exports = (api) => {
     visitor: {
       ThisExpression(path) {
         path.replaceWith(t.identifier("globalThis"));
-      }
+      },
       // highlight-start
       FunctionParent(path) {
         if (!path.isArrowFunctionExpression()) {
