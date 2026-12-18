@@ -385,6 +385,11 @@ from popular JavaScript module loaders (AMD, CommonJS). Runtime behaviour
 defined by a host-defined default loader. Implicitly async model – no code
 executes until requested modules are available and processed.
 
+Static `import` declarations are hoisted. Moving an `import` below a statement
+does not make that statement run before the imported module's side effects.
+By default, Babel preserves this ordering when it transforms static imports
+to CommonJS `require()` calls.
+
 ```js title="JavaScript"
 // lib/math.js
 export function sum(x, y) {
