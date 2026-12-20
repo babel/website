@@ -21,7 +21,7 @@ addSideEffect(path, 'source');
 
 ```js title="JavaScript"
 import { addNamed } from "@babel/helper-module-imports";
-// if the hintedName isn't set, the function will gennerate a uuid as hintedName itself such as '_named'
+// By default, Babel uses the imported name to generate a local identifier.
 addNamed(path, 'named', 'source');
 ```
 
@@ -43,9 +43,13 @@ addDefault(path, 'source');
 
 ```js title="JavaScript"
 import { addDefault } from "@babel/helper-module-imports";
-// If 'hintedName' exists in scope, the name will be '_hintedName2', '_hintedName3', ...
-addDefault(path, 'source', { nameHint: "hintedName" })
+const local = addDefault(path, 'source', { nameHint: "hintedName" });
 ```
+
+For both `addDefault` and `addNamed`, `nameHint` suggests a base name for the local binding.
+In this example Babel generates `_hintedName` even if `hintedName` is already in scope.
+If `_hintedName` is already in scope, Babel generates `_hintedName2`, then `_hintedName3`, and so on.
+Use the identifier returned by the helper (`local` here) when referencing the import.
 
 ### `import * as _namespace from "source"`
 
