@@ -36,6 +36,26 @@ Please see [babel/babel#842](https://github.com/babel/babel/issues/842), [babel/
 [babel/babel#733](https://github.com/babel/babel/issues/733) and [babel/babel#730](https://github.com/babel/babel/issues/730) for
 more information.
 
+## Why does Babel output `(0, _receiver.getReceiver)()` for an imported function call?
+
+Consider a call to a named import:
+
+```js title="JavaScript"
+import { getReceiver } from "./receiver.js";
+
+getReceiver();
+```
+
+When Babel [transforms the module to CommonJS](plugin-transform-modules-commonjs.md), the call can become:
+
+```js title="JavaScript (transformed excerpt)"
+var _receiver = require("./receiver.js");
+
+(0, _receiver.getReceiver)();
+```
+
+Calling `_receiver.getReceiver()` directly would pass the CommonJS exports object as `this`. The comma operator evaluates to the function value without retaining `_receiver` as the receiver. This preserves the original call's behavior: if `getReceiver` is a strict-mode function, `this` is `undefined`.
+
 ## Why is `this` being remapped to `undefined`?
 
 Babel assumes that all input code is an ES2015 module. ES2015 modules are implicitly strict mode so this means
