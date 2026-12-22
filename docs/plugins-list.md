@@ -13,6 +13,7 @@ sidebar_label: Plugins List
 - [decorators](plugin-proposal-decorators.md)
 - [import-defer](plugin-proposal-import-defer.md)
 - [import-wasm-source](plugin-proposal-import-wasm-source.md)
+- [regexp-buffer-boundaries](plugin-proposal-regexp-buffer-boundaries.md)
 - [text-modules](plugin-proposal-text-modules.md)
 
 #### Early stages

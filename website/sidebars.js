@@ -248,6 +248,7 @@ module.exports = {
         "babel-plugin-proposal-decorators",
         "babel-plugin-proposal-import-defer",
         "babel-plugin-proposal-import-wasm-source",
+        "babel-plugin-proposal-regexp-buffer-boundaries",
         "babel-plugin-proposal-text-modules",
       ],
       "Early stages": [
