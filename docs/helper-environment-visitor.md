@@ -201,7 +201,7 @@ module.exports = (api) => {
     visitor: {
       ThisExpression(path) {
         path.replaceWith(t.identifier("globalThis"));
-      }
+      },
       FunctionParent(path) {
         if (!path.isArrowFunctionExpression()) {
           path.skip();
@@ -249,7 +249,7 @@ module.exports = (api) => {
       },
       // highlight-start
       environmentVisitor
-    ]);
+    ]),
     // highlight-end
   }
 }
