@@ -140,7 +140,7 @@ Babel can be configured using any file extension natively supported by Node.js, 
   synchronously. They have been supported since `v7.8.0`.
 
 - `babel.config.js` and `.babelrc.js` behave like the `.mjs` equivalents when your `package.json`
-  file contains the [`"type": "module"`](https://nodejs.org/api/esm.html#esm_code_package_json_code_code_type_code_field)
+  file contains the [`"type": "module"`](https://nodejs.org/api/packages.html#type)
   option, otherwise they are exactly the same as the `.cjs` files.
 
 
@@ -250,7 +250,7 @@ module.exports = require("babel-jest").default.createTransformer({
 ```
 
 and with that saved somewhere, you'd then use that file in the place of `babel-jest` in
-your Jest options via the [transform option](https://jestjs.io/docs/en/configuration#transform-object-string-string):
+your Jest options via the [transform option](https://jestjs.io/docs/configuration#transform-objectstring-pathtotransformer--pathtotransformer-object):
 
 ```json title="jest.config.js"
 "transform": {
