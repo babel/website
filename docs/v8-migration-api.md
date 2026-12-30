@@ -1549,25 +1549,25 @@ Other than the changes listed below, `@babel/parser` is affected by all the [AST
 
 - Remove named export `environmentVisitor` ([#15550](https://github.com/babel/babel/pull/15550))
 
-  __Migration__: Import it from [`@babel/helper-environment-visitor`](./helper-environment-visitor.md).
+  __Migration__: Use `visitors.environmentVisitor` from [`@babel/traverse`](./traverse.md) instead. It is a function that merges the given visitor with the environment visitor.
 
   ```diff
   - import { environmentVisitor } from "@babel/helper-replace-supers";
-  + import environmentVisitor from `@babel/helper-environment-visitor`;
+  + import { visitors } from "@babel/traverse";
+  + const environmentVisitor = visitors.environmentVisitor({});
   ```
 
 - Remove named export `skipAllButComputedKey` ([#15550](https://github.com/babel/babel/pull/15550))
 
-  __Migration__: Use [`requeueComputedKeyAndDecorators`](./helper-environment-visitor.md#requeuecomputedkeyanddecorators) instead. Find and replace the following import and usage
+  __Migration__: Use the `NodePath` method `path.requeueComputedKeyAndDecorators()` instead. Find and replace the following import and usage
   ```js title="my-babel7-plugin.js"
   import { skipAllButComputedKey } from "@babel/helper-replace-supers";
   skipAllButComputedKey(path);
   ```
   to
   ```js title="my-babel8-plugin.js"
-  import { requeueComputedKeyAndDecorators } from `@babel/helper-environment-visitor`;
   path.skip();
-  requeueComputedKeyAndDecorators(path);
+  path.requeueComputedKeyAndDecorators();
   ```
 
 ### `@babel/helper-simple-access`

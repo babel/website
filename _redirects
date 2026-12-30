@@ -67,6 +67,21 @@ https://babel.netlify.com/* https://babeljs.io/:splat 301!
 # Removed packages
 /docs/babel-highlight /docs/babel-code-frame#migrating-from-babelhighlight
 
+# Helpers removed in Babel 8
+/docs/babel-helper-bindify-decorators                          https://v7.babeljs.io/docs/babel-helper-bindify-decorators
+/docs/babel-helper-builder-binary-assignment-operator-visitor  https://v7.babeljs.io/docs/babel-helper-builder-binary-assignment-operator-visitor
+/docs/babel-helper-call-delegate                               https://v7.babeljs.io/docs/babel-helper-call-delegate
+/docs/babel-helper-define-map                                  https://v7.babeljs.io/docs/babel-helper-define-map
+/docs/babel-helper-environment-visitor                         https://v7.babeljs.io/docs/babel-helper-environment-visitor
+/docs/babel-helper-explode-assignable-expression               https://v7.babeljs.io/docs/babel-helper-explode-assignable-expression
+/docs/babel-helper-explode-class                               https://v7.babeljs.io/docs/babel-helper-explode-class
+/docs/babel-helper-function-name                               https://v7.babeljs.io/docs/babel-helper-function-name
+/docs/babel-helper-get-function-arity                          https://v7.babeljs.io/docs/babel-helper-get-function-arity
+/docs/babel-helper-hoist-variables                             https://v7.babeljs.io/docs/babel-helper-hoist-variables
+/docs/babel-helper-regex                                       https://v7.babeljs.io/docs/babel-helper-regex
+/docs/babel-helper-simple-access                               https://v7.babeljs.io/docs/babel-helper-simple-access
+/docs/babel-helper-split-export-declaration                    https://v7.babeljs.io/docs/babel-helper-split-export-declaration
+
 # Plugins renamed from -proposal- to -transform-
 /docs/babel-plugin-proposal-class-static-block                      /docs/babel-plugin-transform-class-static-block
 /docs/babel-plugin-proposal-private-property-in-object              /docs/babel-plugin-transform-private-property-in-object
