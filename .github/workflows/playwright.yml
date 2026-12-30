@@ -11,12 +11,17 @@ jobs:
     timeout-minutes: 60
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
         with:
           node-version: lts/*
       - name: Install dependencies
-        run: yarn
+        env:
+          YARN_ENABLE_HARDENED_MODE: true # enable hardened mode as CI may run on untrusted repos
+          YARN_ENABLE_SCRIPTS: false # disable post-install scripts
+        run: yarn install --immutable
       - name: Install Playwright Browsers
         run: yarn playwright install --with-deps chromium
       - name: Prepare sponsor fixtures
@@ -25,7 +30,7 @@ jobs:
         run: yarn playwright test
         env:
           ARGOS_PROJECT: babel/website
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() }}
         with:
           name: playwright-report
