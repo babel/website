@@ -4,7 +4,7 @@ title: "@babel/helper-optional-chaining"
 sidebar_label: helper-optional-chaining
 ---
 
-`@babel/helper-optional-chaining` transforms optional chains (`a?.b`, `a?.()`) into nullish checks. It is used by [`@babel/plugin-transform-optional-chaining`](plugin-transform-optional-chaining.md), and plugins that need to remove an optional chain before compiling something inside it (for example, a private member in `a?.#b`) can use it too.
+`@babel/helper-optional-chaining` transforms optional chains (`a?.b`, `a?.()`) into nullish checks. It is used by [`@babel/plugin-transform-optional-chaining`](plugin-transform-optional-chaining.md) and [`@babel/plugin-proposal-partial-application`](plugin-proposal-partial-application.md), and other plugins that need to remove an optional chain before compiling something inside it (for example, a private member in `a?.#b`) can use it too.
 
 ```shell npm2yarn
 npm install @babel/helper-optional-chaining --save
