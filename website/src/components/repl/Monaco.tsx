@@ -55,6 +55,12 @@ const asyncPromise = (async function () {
   });
 })();
 
+// Leave Ctrl+L and Cmd+L available for the browser address bar.
+monaco.editor.addKeybindingRule({
+  keybinding: monaco.KeyMod.CtrlCmd | monaco.KeyCode.KeyL,
+  command: "-expandLineSelection",
+});
+
 monaco.languages.typescript.typescriptDefaults.setCompilerOptions({
   jsx: monaco.languages.typescript.JsxEmit.React,
   module: monaco.languages.typescript.ModuleKind.ESNext,
