@@ -260,6 +260,7 @@ module.exports = {
         "babel-plugin-proposal-filtered-namespaces",
         "babel-plugin-proposal-function-bind",
         "babel-plugin-proposal-function-sent",
+        "babel-plugin-proposal-import-sync",
         "babel-plugin-proposal-optional-chaining-assign",
         "babel-plugin-proposal-partial-application",
         "babel-plugin-proposal-pipeline-operator",
