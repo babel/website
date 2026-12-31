@@ -1245,7 +1245,7 @@ Most of the changes to our TypeScript-specific AST nodes are to reduce the diffe
   t.numericLiteral(-1);
   ```
 
-  __Migration__: To represent a negative number, use `t.unaryExpression("-", t.numericLiteral(1))`. To represent NaN or Infinity, use `t.identifier("NaN")`. To convert a generic numeric value (which could also be negative, NaN, or an inifinity) to the proper AST node, use `t.valueToNode(num)`.
+  __Migration__: To represent a negative number, use `t.unaryExpression("-", t.numericLiteral(1))`. To represent NaN or Infinity, use `t.identifier("NaN")`. To convert a generic numeric value (which could also be negative, NaN, or an infinity) to the proper AST node, use `t.valueToNode(num)`.
 
 ### `@babel/parser`
 
@@ -1270,7 +1270,7 @@ Other than the changes listed below, `@babel/parser` is affected by all the [AST
   // { label: "name", ... other properties }
   ```
 
-  Note that `tokens[].type` is meant to be an opaque object used as an identity for token types, as if it was a symol. Its exact shape is meant to be an internal implementation detail.
+  Note that `tokens[].type` is meant to be an opaque object used as an identity for token types, as if it was a symbol. Its exact shape is meant to be an internal implementation detail.
 
 - Tokenize private names (`#priv`) as a single `privateName` token ([#13256](https://github.com/babel/babel/pull/13256))
 
